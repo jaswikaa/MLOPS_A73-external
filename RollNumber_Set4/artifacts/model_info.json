@@ -1,0 +1,9 @@
+{
+  "model": "LogisticRegression",
+  "metrics": {
+    "accuracy": 0.7727272727272727,
+    "macro_precision": 0.7615670381627829,
+    "macro_recall": 0.7715239980207818,
+    "macro_f1": 0.765084295037707
+  }
+}
